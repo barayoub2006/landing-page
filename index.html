@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمة رقمية مبتكرة</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a2e;
+        }
+        .hero-section {
+            background-image: url('https://placehold.co/1920x1080/2d3748/ffffff?text=Digital+Service+Hero');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            position: relative;
+        }
+        .hero-overlay {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        .card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Hero Section -->
+    <header class="hero-section flex items-center justify-center text-center">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 p-4">
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-4 animate-pulse">
+                نحول أفكارك إلى واقع
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200">حلول رقمية مبتكرة لتنمية أعمالك.</p>
+            <a href="#contact" class="mt-8 inline-block bg-teal-500 text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-teal-400 transition duration-300 transform hover:scale-105">
+                ابدأ مشروعك الآن
+            </a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">مميزات خدمتنا</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15H9v-2h2v2zm0-4H9V7h2v6zm4 4h-2v-6h2v6z"/></svg>
+                    <h3 class="text-2xl font-bold mb-2">تصميم عصري</h3>
+                    <p class="text-gray-400">نقدم تصميمًا أنيقًا ومتجاوبًا على جميع الأجهزة.</p>
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15H9v-2h2v2zm0-4H9V7h2v6zm4 4h-2v-6h2v6z"/></svg>
+                    <h3 class="text-2xl font-bold mb-2">أداء سريع</h3>
+                    <p class="text-gray-400">مواقعنا مصممة لتحميل سريع وتجربة مستخدم سلسة.</p>
+                </div>
+                <!-- Feature Card 3 -->
+                <div class="card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <svg class="w-16 h-16 mx-auto mb-4 text-teal-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15H9v-2h2v2zm0-4H9V7h2v6zm4 4h-2v-6h2v6z"/></svg>
+                    <h3 class="text-2xl font-bold mb-2">دعم فني</h3>
+                    <p class="text-gray-400">نقدم دعمًا متواصلًا بعد التسليم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="py-20 bg-gray-800 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-4">جاهز لتحويل فكرتك إلى حقيقة؟</h2>
+            <p class="max-w-3xl mx-auto text-gray-400 mb-8">
+                اتصل بنا الآن للحصول على استشارة مجانية.
+            </p>
+            <a href="https://wa.me/213668476126" class="inline-block bg-teal-500 text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-teal-400 transition duration-300 transform hover:scale-105">
+                تواصل معنا
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4">اتصل بنا</h2>
+            <p class="max-w-3xl mx-auto text-gray-400 mb-8">
+                نحن في خدمتك دائمًا.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-8">
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold">البريد الإلكتروني</h3>
+                    <p class="text-gray-400">
+                        <a href="mailto:ayoubbarour2006@gmail.com" class="hover:text-teal-400 transition duration-300">ayoubbarour2006@gmail.com</a>
+                    </p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold">رقم الهاتف</h3>
+                    <p class="text-gray-400">
+                        <a href="tel:+213668476126" class="hover:text-teal-400 transition duration-300">+213 668476126</a>
+                    </p>
+                </div>
+                <!-- WhatsApp Link -->
+                <div class="text-center">
+                    <h3 class="text-2xl font-bold">واتساب</h3>
+                    <p class="text-gray-400">
+                        <a href="https://wa.me/213668476126" target="_blank" class="hover:text-teal-400 transition duration-300">
+                           ابدأ محادثة
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 text-center text-gray-500">
+        <p>&copy; 2025 أيوب بارور. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
